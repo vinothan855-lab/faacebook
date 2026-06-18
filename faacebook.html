@@ -1,0 +1,169 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Student Management System</title>
+
+    <style>
+        *{
+            margin:0;
+            padding:0;
+            box-sizing:border-box;
+            font-family: Arial, sans-serif;
+        }
+
+        body{
+            background:#f4f4f4;
+        }
+
+        header{
+            background:#007bff;
+            color:white;
+            padding:20px;
+            text-align:center;
+        }
+
+        nav{
+            background:#0056b3;
+            padding:10px;
+            text-align:center;
+        }
+
+        nav a{
+            color:white;
+            text-decoration:none;
+            margin:0 15px;
+            font-weight:bold;
+        }
+
+        .container{
+            width:80%;
+            margin:30px auto;
+        }
+
+        .card{
+            background:white;
+            padding:20px;
+            border-radius:10px;
+            box-shadow:0 2px 8px rgba(0,0,0,0.2);
+        }
+
+        h2{
+            margin-bottom:15px;
+        }
+
+        input{
+            width:100%;
+            padding:10px;
+            margin:8px 0;
+            border:1px solid #ccc;
+            border-radius:5px;
+        }
+
+        button{
+            background:#007bff;
+            color:white;
+            border:none;
+            padding:10px 20px;
+            border-radius:5px;
+            cursor:pointer;
+        }
+
+        button:hover{
+            background:#0056b3;
+        }
+
+        table{
+            width:100%;
+            border-collapse:collapse;
+            margin-top:20px;
+        }
+
+        table, th, td{
+            border:1px solid #ddd;
+        }
+
+        th{
+            background:#007bff;
+            color:white;
+        }
+
+        th, td{
+            padding:10px;
+            text-align:center;
+        }
+
+        footer{
+            text-align:center;
+            padding:15px;
+            margin-top:30px;
+            background:#007bff;
+            color:white;
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <h1>Student Management System</h1>
+    </header>
+
+    <nav>
+        <a href="#">Home</a>
+        <a href="#">Add Student</a>
+        <a href="#">View Students</a>
+        <a href="#">Contact</a>
+    </nav>
+
+    <div class="container">
+
+        <div class="card">
+            <h2>Add Student</h2>
+
+            <form>
+                <input type="text" placeholder="Enter Student Name" required>
+
+                <input type="number" placeholder="Enter Age" required>
+
+                <input type="text" placeholder="Enter Department" required>
+
+                <button type="submit">Add Student</button>
+            </form>
+        </div>
+
+        <div class="card" style="margin-top:20px;">
+            <h2>Student Records</h2>
+
+            <table>
+                <tr>
+                    <th>ID</th>
+                    <th>Name</th>
+                    <th>Age</th>
+                    <th>Department</th>
+                </tr>
+
+                <tr>
+                    <td>1</td>
+                    <td>Vino</td>
+                    <td>20</td>
+                    <td>CSE</td>
+                </tr>
+
+                <tr>
+                    <td>2</td>
+                    <td>Kumar</td>
+                    <td>21</td>
+                    <td>IT</td>
+                </tr>
+            </table>
+        </div>
+
+    </div>
+
+    <footer>
+        <p>&copy; 2026 Student Management System</p>
+    </footer>
+
+</body>
+</html>
